@@ -38,6 +38,14 @@ Mein nächster Schwerpunkt: Microsoft Azure und das Microsoft-Ökosystem, beglei
 </tr>
 </table>
 
+## Öffentliches Projekt
+
+### [PSP-Generator](https://razavanni.github.io/diagramme/)
+
+Ein browserbasiertes Tool, das aus einfachem Text Projektstrukturpläne und Gantt-Diagramme erstellt – mit kritischem Pfad, Teilen per Link sowie PNG- und JSON-Export. Es läuft vollständig im Browser; Pläne werden nicht hochgeladen.
+
+**Angular 21 · TypeScript · Tailwind CSS 4** · [Quellcode auf GitHub](https://github.com/razavanni/diagramme)
+
 
 ## Tech-Stack
  
