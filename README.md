@@ -4,8 +4,8 @@
  
 Ich bin Razvan, Fachinformatiker in Ausbildung aus dem Ruhrgebiet. Am liebsten baue ich Tools, die ein echtes Problem lösen. Meistens sind das Probleme, die ich selbst im Alltag habe: Wenn mich etwas regelmäßig nervt, schreibe ich etwas, das es mir abnimmt.
  
-- 🔭 **Aktuell:** Web-Apps mit **Angular**, **TypeScript** und **Tailwind CSS**
-- 🌱 **Am Lernen:** Cloud mit **Microsoft Azure**, mehrere Microsoft-Zertifizierungen sind in Planung
+- 🔭 **Aktuell:** Web-Apps und installierbare PWAs mit **Angular**, **TypeScript**, **Tailwind CSS** und je nach Aufgabe **.NET/C#**
+- 🧩 **Backend & Cloud:** **ASP.NET Core**, **SQL Server/EF Core** und **Azure**; außerdem **PHP/CodeIgniter** und **MySQL**
 - 🏠 **Privat:** mein eigenes **Home-Assistant**-Smart-Home
 - 🤖 **Arbeitsweise:** Ich entwickle mit KI-Tools wie **Claude Code** und **GitHub Copilot** und nutze sie als Pair-Programmer, nicht als Ersatz fürs Verstehen
 - 🎮 **Nebenbei:** kleine Spiele-Prototypen für Freunde
@@ -18,7 +18,7 @@ Ich bin Razvan, Fachinformatiker in Ausbildung aus dem Ruhrgebiet. Am liebsten b
 
  ### 🌐 Web
  
-Moderne Web-Apps und Webseiten, die schnell laden und auf jedem Gerät funktionieren. Vom ersten Entwurf bis zum automatischen Deployment.
+Web-Apps und installierbare PWAs für Planung, persönliche Finanzen und Alltagsorganisation. Angular, TypeScript und Tailwind im Frontend – dazu APIs und Datenbanken, wenn es die Aufgabe verlangt.
  
 </td>
 <td width="33%" valign="top">
@@ -32,25 +32,16 @@ Home Assistant auf dem Raspberry Pi, ein Tablet als Wand-Dashboard, Lampen und A
 
  ### ☁️ Cloud
  
-Mein nächster Schwerpunkt: Microsoft Azure und das Microsoft-Ökosystem, begleitet von Zertifizierungen.
+APIs mit ASP.NET Core, Datenhaltung mit SQL Server/EF Core und Deployments mit Azure App Service. Außerdem arbeite ich mit PHP und MySQL.
  
 </td>
 </tr>
 </table>
 
-## Öffentliches Projekt
-
-### [PSP-Generator](https://razavanni.github.io/diagramme/)
-
-Ein browserbasiertes Tool, das aus einfachem Text Projektstrukturpläne und Gantt-Diagramme erstellt – mit kritischem Pfad, Teilen per Link sowie PNG- und JSON-Export. Es läuft vollständig im Browser; Pläne werden nicht hochgeladen.
-
-**Angular 21 · TypeScript · Tailwind CSS 4** · [Quellcode auf GitHub](https://github.com/razavanni/diagramme)
-
-
 ## Tech-Stack
  
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,angular,tailwind,html,css,git,github,githubactions,azure,raspberrypi,vscode&perline=12" alt="Tech-Stack">
+  <img src="https://skillicons.dev/icons?i=ts,js,angular,tailwind,html,css,cs,dotnet,php,mysql,azure,android,capacitor,raspberrypi,git,github,githubactions,vscode&perline=12" alt="Tech-Stack">
 </p>
 
 ## Kontakt
